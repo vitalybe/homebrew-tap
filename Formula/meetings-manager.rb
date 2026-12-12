@@ -1,8 +1,8 @@
 class MeetingsManager < Formula
   desc "Find free slots and send Outlook meeting invites from the terminal"
   homepage "https://github.com/vitalybe/meeting-invite"
-  url "https://github.com/vitalybe/meeting-invite/archive/refs/tags/v0.7.0.tar.gz"
-  sha256 "e61c3776d9883dc16ef29d8cf3abddf314c7b248ef5e58c7c8a45c1efb766c22"
+  url "https://github.com/vitalybe/meeting-invite/archive/refs/tags/v0.7.1.tar.gz"
+  sha256 "b884c63d13a54fa220422fb8843d800571f0466a9c0412ead3e6c4b15b52f6a3"
   license :cannot_represent
   head "https://github.com/vitalybe/meeting-invite.git", branch: "main"
 
